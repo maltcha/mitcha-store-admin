@@ -1,1 +1,1 @@
-# mitcha-store-admin
+# mitcha-katalog-store
